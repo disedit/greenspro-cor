@@ -31,11 +31,11 @@ const themeColors = {
 useHead({
   title,
   htmlAttrs: {
-    class: `primary-${page.fields?.primary_color}`,
-    meta: [
-      { name: 'theme-color', content: themeColors[page.fields?.primary_color] || '#a0dc7c' }
-    ]
-  }
+    class: `primary-${page.fields?.primary_color}`
+  },
+  meta: [
+    { name: 'theme-color', content: themeColors[page.fields?.primary_color] || '#a0dc7c' }
+  ]
 })
 </script>
 
