@@ -73,7 +73,7 @@ useHead({
           </div>
         </address>
         <div v-if="event.fields.details || event.fields.short_description" class="flex gap-2 text-md leading-none">
-          <Icon name="ri:information-2-line" />
+          <Icon name="ri:information-2-line" class="shrink-0" />
           <div>
             <div v-html="event.fields.short_description" class="text-md" />
             <div v-html="event.fields.details" class="text-md" />
